@@ -74,4 +74,27 @@ Once the player makes their first move, the Ai moves. On the player's next turn,
 [![asciicast](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V.svg)](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V)
 
 
+## 05/06/2024
+
+### City Addresses
+
+Work in progress<br>
+### Step 1:
+Iterate over the addresses HashMap and print them out.<br>
+
+Verify that your address generator works by <br>
+
+### Print size of HashMap
+In your main function, print out the size of the addresses, the number of Streets, and the number of Avenues. Why is this consistent with the city you randomly created on that run?<br>
+
+![Screenshot (539)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/307ad7d8-e735-4efc-a7cb-3499da9a29b5)
+
+## 05/07/2024
+### Rustlings progress
+![Screenshot (540)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/501666a2-7531-4895-accc-765b9a1c53d1)
+
+
+
+
+
 
