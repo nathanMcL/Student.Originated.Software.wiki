@@ -70,7 +70,7 @@ Started modifying the game. I am trying to use the logic that the Ai uses to det
 ### TicTacToe
 
 Once the player makes their first move, the Ai moves. On the player's next turn, an option becomes available named ```suggest```, the player can enter for assitance. The ```suggest``` option will provide the player a move choice the player can choose.<br>
-
+my video got deleted...uhh! 👎 
 [![asciicast](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V.svg)](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V)
 
 
@@ -93,8 +93,52 @@ In your main function, print out the size of the addresses, the number of Street
 ### Rustlings progress
 ![Screenshot (540)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/501666a2-7531-4895-accc-765b9a1c53d1)
 
+## 05/20/2024
+### Rustlings progress
+![Screenshot (559)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/395da4fe-ec3e-4730-83e4-f5f64b673495)
+![Screenshot (560)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/7e6ca465-abf9-46e5-91be-9ae8140960a7)
+
+## 05/20/22024
+
+### Conway's Game of Life
+
+Rust toolchain:<br>
 
 
+` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
 
+
+```
+rustup --version
+rustc --version
+cargo --version
+
+```
+next:<br>
+
+` curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh `
+
+next:<br>
+
+` cargo install cargo-generate `
+
+next:<br>
+
+` npm install npm@latest -g `
+
+Clone the Project:<br>
+
+` cargo generate --git https://github.com/rustwasm/wasm-pack-template `
+
+The new project name will be:<br>
+
+
+`wasm-game-of-life`
+
+## 06/03/2024
+
+Rustlings progress
+
+![Screenshot (590)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/9eaf23c1-327c-4dec-bb66-eb60f94cf702)
 
 
