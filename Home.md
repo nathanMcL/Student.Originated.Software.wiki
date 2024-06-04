@@ -138,9 +138,7 @@ The new project name will be:<br>
 
 `wasm-game-of-life`
 
-{o.o}
- /|\
- _|_
+
 
 Next,
 - Navigate into `wasm-game-of-life`
@@ -158,11 +156,13 @@ error: npm error could not determine executable to run
 
 try:
 
-`nvm install 14`
-`nvm use 14`
-`nvm alias default 14`
+`nvm install 14`<br>
+Next:<br>
+`nvm use 14`<br>
+Next:<br>
+`nvm alias default 14`<br>
 
-then:
+then:<br>
 ```
 node -v
 npm -v
@@ -175,7 +175,6 @@ Now try the command again,
 Navigate into the new `www` directory.<br>
 
 enter:
-
 ` npm install `
 
 ### Next,
