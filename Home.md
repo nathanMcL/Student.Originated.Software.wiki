@@ -106,7 +106,9 @@ Rust toolchain:<br>
 
 
 ` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
-
+- Source the environement file:
+ 
+` . "/workspace/.cargo/env" `
 
 ```
 rustup --version
@@ -117,6 +119,7 @@ cargo --version
 next:<br>
 
 ` curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh `
+
 
 next:<br>
 
@@ -134,6 +137,81 @@ The new project name will be:<br>
 
 
 `wasm-game-of-life`
+
+{o.o}
+ /|\
+ _|_
+
+Next,
+- Navigate into `wasm-game-of-life`
+
+Enter this command:
+
+` wasm-pack build `
+
+### Putting it into a Web Page<br>
+To take this wasm-game-of-life package and use it on a Web page run this command:<br>
+
+` npm init wasm-app www `
+
+error: npm error could not determine executable to run
+
+try:
+
+`nvm install 14`
+`nvm use 14`
+`nvm alias default 14`
+
+then:
+```
+node -v
+npm -v
+
+```
+Now try the command again,
+
+` npm init wasm-app www `
+
+Navigate into the new `www` directory.<br>
+
+enter:
+
+` npm install `
+
+### Next,
+Modify wasm-game-of-life/www/index.js to import wasm-game-of-life instead of the hello-wasm-pack package.<br>
+
+then:<br>
+`npm install` again.
+
+### Serving Locally<br>
+
+`npm run start`
+
+Once I click to open in the browser I receive the following:<br>
+
+" Invalid Host header "
+
+- To resolve the  "Invalid Host Header" message.<br>
+
+- Open the webpack.config.js file and find the devServer configuration. Modify it to include disableHostCheck: true. The configuration might look like this: 
+
+```
+module.exports = {
+  // other configuration options...
+  devServer: {
+    // other devServer options...
+    disableHostCheck: true,  // add this line
+    host: '0.0.0.0',  // you can also add this line to allow access from any IP address
+  }
+};
+
+```
+## Important:
+Anytime you make changes and want them reflected on http://localhost:8080/, just re-run the wasm-pack build command within the wasm-game-of-life directory. <br>
+![Screenshot (592)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/58a3dd72-3446-4a42-b881-378c64662d30)
+
+
 
 ## 06/03/2024
 
